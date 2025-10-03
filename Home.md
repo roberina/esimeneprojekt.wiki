@@ -119,9 +119,6 @@
 <li data-start="2277" data-end="2320">
 <p data-start="2279" data-end="2320">⚠️ Parandada: paremini ajastada testimist</p>
 </li>
-<li data-start="2321" data-end="2395">
-<p data-start="2323" data-end="2395">📚 Õppisime: HTML-i semantika, CSS layout’id, Figmast arendusse üleminek</p>
-</li>
 </ul>
 <hr data-start="2397" data-end="2400">
 <h2 data-start="2402" data-end="2414">📎 Lingid</h2>
