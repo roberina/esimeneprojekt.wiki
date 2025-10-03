@@ -33,7 +33,7 @@
 <p data-start="689" data-end="731">🛠️ Loodud GitHubi repo ja kaustastruktuur</p>
 </li>
 <li data-start="732" data-end="758">
-<p data-start="734" data-end="758">🧑‍🤝‍🧑 Rollide jaotus:</p>
+<p data-start="734" data-end="758">🧑‍🤝‍🧑 Rollide jaotus</p>
 </li>
 </ul>
 
