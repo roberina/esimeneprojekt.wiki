@@ -127,11 +127,11 @@
 <h2>🧑‍💻 Tiimiliikmete õppimised</h2>
 <ul>
   <li><strong>Robby:</strong> Õppisin Figmast rohkem, õppisin õpetama rohkem, tiimitööd, arutlemist.</li>
-  <li><strong>Emily:</strong> Süvenes CSS Flexboxi ja Grid-i kasutamisse.</li>
-  <li><strong>Sörel:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
-  <li><strong>Remo:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
-  <li><strong>Sven:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
-  <li><strong>Kevin:</strong> Õppis HTML semantikat ja arendas oskust paigutusi mõista.</li>
+  <li><strong>Emily:</strong> Figma, tiimijuhtimist, suhtlemisoskus</li>
+  <li><strong>Sörel:</strong> Tiimi juhtimist, meeskonnatöö, konfliktide lahendamine</li>
+  <li><strong>Remo:</strong> Juhtimist ja mängu loomist</li>
+  <li><strong>Sven:</strong> HTML ja CSS, kohanemisvõimet, suhtlemisoskus</li>
+  <li><strong>Kevin:</strong> HTML ja CSS, suhtlemisoskust ja tiimitööd.</li>
 </ul>
 
 <hr data-start="2397" data-end="2400">
