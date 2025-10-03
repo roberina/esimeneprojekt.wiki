@@ -1,6 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="242" data-end="286">🛠️ Projekti päevik: 3-päevane arenduslogi</h1>
+<!--StartFragment-->
+<h1 data-start="242" data-end="286">🛠️ Projekti päevik: 3-päevane arenduslogi</h1>
 <blockquote data-start="288" data-end="391">
 <p data-start="290" data-end="391">🗓️ Aeg: 01.10.2025 – 03.10.2025<br data-start="322" data-end="325">
 👥 Tiim: World Of Monsters<br data-start="353" data-end="356">
@@ -120,6 +121,18 @@
 <p data-start="2279" data-end="2320">⚠️ Parandada: paremini ajastada testimist</p>
 </li>
 </ul>
+
+<!-- Lisa õppimised siia -->
+<hr>
+<h2>🧑‍💻 Tiimiliikmete õppimised</h2>
+<ul>
+  <li><strong>Robby:</strong> Õppis HTML semantikat ja arendas oskust paigutusi mõista.</li>
+  <li><strong>Emily:</strong> Süvenes CSS Flexboxi ja Grid-i kasutamisse.</li>
+  <li><strong>Sörel:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
+  <li><strong>Remo:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
+  <li><strong>Sven:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
+</ul>
+
 <hr data-start="2397" data-end="2400">
 <h2 data-start="2402" data-end="2414">📎 Lingid</h2>
 <ul data-start="2416" data-end="2567">
@@ -127,6 +140,7 @@
 <p data-start="2418" data-end="2478">🔗 GitHub repo: <a data-start="2434" data-end="2476" rel="noopener" target="_new" class="decorated-link" href="https://github.com/roberina/esimeneprojekt">https://github.com/roberina/esimeneprojekt<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
 <li data-start="2479" data-end="2567">
-<p data-start="2481" data-end="2567">🎨 Figma prototüüp: <a data-start="2501" data-end="2567" rel="noopener" target="_new" class="decorated-link cursor-pointer">https://www.figma.com/design/PAvLYvYarApwcQHuhzG9Kl/EsimeneProjekt</a></p></li></ul><!--EndFragment-->
+<p data-start="2481" data-end="2567">🎨 Figma prototüüp: <a data-start="2501" data-end="2567" rel="noopener" target="_new" class="decorated-link cursor-pointer">https://www.figma.com/design/PAvLYvYarApwcQHuhzG9Kl/EsimeneProjekt</a></p></li></ul>
+<!--EndFragment-->
 </body>
 </html>
