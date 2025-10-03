@@ -110,9 +110,6 @@
 <li data-start="2104" data-end="2132">
 <p data-start="2106" data-end="2132">📄 README ja wiki täidetud</p>
 </li>
-<li data-start="2170" data-end="2199">
-<p data-start="2172" data-end="2199">🚀 Projekt edukalt esitatud</p>
-</li>
 </ul>
 <h3 data-start="2201" data-end="2219">📝 Refleksioon</h3>
 <ul data-start="2221" data-end="2395">
