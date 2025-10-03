@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment-->
-<h1 data-start="242" data-end="286">🛠️ Projekti päevik: 3-päevane arenduslogi</h1>
+<h1 data-start="242" data-end="286">🛠️ Projekti päevik: 3-päevane Projekt</h1>
 <blockquote data-start="288" data-end="391">
 <p data-start="290" data-end="391">🗓️ Aeg: 01.10.2025 – 03.10.2025<br data-start="322" data-end="325">
 👥 Tiim: World Of Monsters<br data-start="353" data-end="356">
