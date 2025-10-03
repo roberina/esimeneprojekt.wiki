@@ -2,9 +2,9 @@
 <body>
 <!--StartFragment--><h1 data-start="287" data-end="331">🛠️ Projekti päevik: 3-päevane arenduslogi</h1>
 <blockquote data-start="333" data-end="431">
-<p data-start="335" data-end="431">🗓️ Aeg: DD.MM.YYYY – DD.MM.YYYY<br data-start="367" data-end="370">
-👥 Tiim: [Tiiminimi]<br data-start="392" data-end="395">
-🎯 Projekti teema: [Lühikirjeldus]</p>
+<p data-start="335" data-end="431">🗓️ Aeg: 01.10.2025 – 03.10.2025<br data-start="367" data-end="370">
+👥 Tiim: World Of Monsters<br data-start="392" data-end="395">
+</p>
 </blockquote>
 <hr data-start="433" data-end="436">
 <h2 data-start="438" data-end="481">🗓️ Päev 1 – Ideearendus ja planeerimine</h2>
@@ -34,30 +34,15 @@
 <li data-start="727" data-end="771">
 <p data-start="729" data-end="771">🛠️ Loodud GitHubi repo ja kaustastruktuur</p>
 </li>
-<li data-start="772" data-end="834">
-<p data-start="774" data-end="834">🗂️ Tööriistad kokku lepitud: [nt Figma, Trello, Miro, Docs]</p>
-</li>
 <li data-start="835" data-end="861">
 <p data-start="837" data-end="861">🧑‍🤝‍🧑 Rollide jaotus:</p>
 </li>
 </ul>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Tiimiliige | Roll
--- | --
-Nimi 1 | Front-end
-Nimi 2 | Back-end
-Nimi 3 | Disain / UX
-Nimi 4 | Dokumentatsioon / QA
 
-</div></div>
 <h3 data-start="1122" data-end="1137">💬 Märkused</h3>
 <ul data-start="1139" data-end="1297">
 <li data-start="1139" data-end="1188">
 <p data-start="1141" data-end="1188">Arutelu käigus tekkis mitu alternatiivset ideed</p>
-</li>
-<li data-start="1189" data-end="1251">
-<p data-start="1191" data-end="1251">Otsustasime MVP-põhiselt ehitada esmalt põhifunktsionaalsuse</p>
-</li>
 <li data-start="1252" data-end="1297">
 <p data-start="1254" data-end="1297">Dokumenteerimine algab juba esimesel päeval</p>
 </li>
@@ -169,16 +154,12 @@ Nimi 4 | Dokumentatsioon / QA
 <h2 data-start="2532" data-end="2544">📎 Lingid</h2>
 <ul data-start="2546" data-end="2770">
 <li data-start="2546" data-end="2614">
-<p data-start="2548" data-end="2614">🔗 GitHub repo: <a data-start="2564" data-end="2614" class="decorated-link cursor-pointer" rel="noopener">https://github.com/kasutajanimi/projekti-nimi<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<p data-start="2548" data-end="2614">🔗 GitHub repo: <a data-start="2564" data-end="2614" class="decorated-link cursor-pointer" rel="noopener">https://github.com/roberina/esimeneprojekt<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
 <li data-start="2615" data-end="2668">
-<p data-start="2617" data-end="2668">🎨 Figma prototüüp: <a data-start="2637" data-end="2668" class="decorated-link cursor-pointer" rel="noopener">https://figma.com/file/...<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<p data-start="2617" data-end="2668">🎨 Figma prototüüp: <a data-start="2637" data-end="2668" class="decorated-link cursor-pointer" rel="noopener">https://www.figma.com/design/PAvLYvYarApwcQHuhzG9Kl/EsimeneProjekt?node-id=0-1&p=f&t=lWuXsUnO596eyeqE-0<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
-<li data-start="2669" data-end="2727">
-<p data-start="2671" data-end="2727">📄 Google Drive / Docs: <a data-start="2695" data-end="2727" class="decorated-link cursor-pointer" rel="noopener">https://docs.google.com/...<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
-</li>
-<li data-start="2728" data-end="2770">
-<p data-start="2730" data-end="2770">🎥 Demo video: <a data-start="2745" data-end="2770" class="decorated-link cursor-pointer" rel="noopener">https://youtu.be/...<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+</a></p>
 </li>
 </ul>
 <!--EndFragment-->
