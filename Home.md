@@ -99,10 +99,6 @@
 </li>
 <li data-start="1947" data-end="1970">
 <p data-start="1949" data-end="1970">Viimased parandused</p>
-</li>
-<li data-start="1971" data-end="2003">
-<p data-start="1973" data-end="2003">Demo ja esitluse ettevalmistus</p>
-</li>
 </ul>
 <h3 data-start="2005" data-end="2017">✅ Tehtud</h3>
 <ul data-start="2019" data-end="2199">
