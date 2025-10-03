@@ -126,7 +126,7 @@
 <hr>
 <h2>🧑‍💻 Tiimiliikmete õppimised</h2>
 <ul>
-  <li><strong>Robby:</strong> Õppisin Figmast rohkem, </li>
+  <li><strong>Robby:</strong> Õppisin Figmast rohkem, õppisin õpetama rohkem, tiimitööd, arutlemist.</li>
   <li><strong>Emily:</strong> Süvenes CSS Flexboxi ja Grid-i kasutamisse.</li>
   <li><strong>Sörel:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
   <li><strong>Remo:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
