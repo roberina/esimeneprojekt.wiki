@@ -107,18 +107,7 @@
 <li data-start="2104" data-end="2132">
 <p data-start="2106" data-end="2132">📄 README ja wiki täidetud</p>
 </li>
-</ul>
-<h3 data-start="2201" data-end="2219">📝 Refleksioon</h3>
-<ul data-start="2221" data-end="2395">
-<li data-start="2221" data-end="2276">
-<p data-start="2223" data-end="2276">✅ Õnnestus: sujuv tiimitöö, visuaalselt tugev tulemus</p>
-</li>
-<li data-start="2277" data-end="2320">
-<p data-start="2279" data-end="2320">⚠️ Parandada: paremini ajastada testimist</p>
-</li>
-</ul>
 
-<!-- Lisa õppimised siia -->
 <hr>
 <h2>🧑‍💻 Tiimiliikmete õppimised</h2>
 <ul>
