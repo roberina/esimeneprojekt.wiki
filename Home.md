@@ -107,15 +107,8 @@
 <ul data-start="2019" data-end="2199">
 <li data-start="2019" data-end="2061">
 <p data-start="2021" data-end="2061">🐞 Veaparandused ja kujunduse täiendused</p>
-</li>
-<li data-start="2062" data-end="2103">
-<p data-start="2064" data-end="2103">🧪 Lõplik testimine (responsive disain)</p>
-</li>
 <li data-start="2104" data-end="2132">
 <p data-start="2106" data-end="2132">📄 README ja wiki täidetud</p>
-</li>
-<li data-start="2133" data-end="2169">
-<p data-start="2135" data-end="2169">🎥 Valmis demo ja esitluse slaidid</p>
 </li>
 <li data-start="2170" data-end="2199">
 <p data-start="2172" data-end="2199">🚀 Projekt edukalt esitatud</p>
