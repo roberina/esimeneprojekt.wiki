@@ -131,6 +131,7 @@
   <li><strong>Sörel:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
   <li><strong>Remo:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
   <li><strong>Sven:</strong> Parandas Figma oskusi ja suutis kujundust arendusse üle kanda.</li>
+  <li><strong>Robby:</strong> Õppis HTML semantikat ja arendas oskust paigutusi mõista.</li>
 </ul>
 
 <hr data-start="2397" data-end="2400">
